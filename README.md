@@ -5,7 +5,7 @@
 
 ## Состав команды
 
-- [Artur570](https://github.com/Artur570) — Ахмадеев Артур, МТ-202
+- [Artur570](https://github.com/Artur570) — Ахмадеев Артур, МТ-202 (Hi:)
 - [BOTEnd](https://github.com/BOTEnd) — Шатров Иван, МТ-202
 - [memseki](https://github.com/memseki) — Вильгаук Артём, МТ-202
 - [Wanted72](https://github.com/Wanted72) — Ермолин Илья, МТ-202
