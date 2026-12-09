@@ -1,0 +1,5 @@
+﻿true_category,pickup,tracking,handover,damage
+pickup,1,0,3,0
+tracking,0,4,0,0
+handover,3,0,1,0
+damage,1,0,0,3
