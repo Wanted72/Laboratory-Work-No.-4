@@ -9,7 +9,7 @@
 - [BOTEnd](https://github.com/BOTEnd) — Шатров Иван, МТ-202 (Да да, я)
 - [memseki](https://github.com/memseki) — Вильгаук Артём, МТ-202 (Тута)
 - [Wanted72](https://github.com/Wanted72) — Ермолин Илья, МТ-202
-- Подгайко, МТ-201
+- [eclipseries](https://github.com/eclipseries) — Подгайко Евгений, МТ-201
 
 ## Задание
 
